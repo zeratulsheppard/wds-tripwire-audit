@@ -1,6 +1,6 @@
 # wds-tripwire-audit
 
-Audits user-fired signature deletions in Tripwire (`tw.torpedodelivery.com`) by
+Audits user-fired signature deletions in Tripwire (`tw.deliverynetwork.space`) by
 polling the chain every 30s, diffing against the previous snapshot, and
 recording any sigs that vanished before their `lifeLeft` timer expired.
 
